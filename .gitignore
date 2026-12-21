@@ -1,0 +1,17 @@
+# Runtime browser profile
+edge_profile/
+
+# Exported files
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local IDE / Claude settings
+.claude/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
